@@ -1,4 +1,5 @@
 # 🎓 EduGuide France — Assistant Administratif Étudiant (RAG)
+![Démo de l'interface EduGuide France](assets/demo.png)
 
 **EduGuide France** est un assistant IA basé sur une architecture **RAG (Retrieval-Augmented Generation)** conçu pour aider les étudiants en France dans leurs démarches administratives (logement, aides financières, CVEC). 
 
