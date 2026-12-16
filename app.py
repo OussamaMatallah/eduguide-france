@@ -1,7 +1,11 @@
+import os
 import streamlit as st
 import streamlit.components.v1 as components
 from src.rag import EduGuideRAG
+from src.ingest import main as ingest_data
 
+if not os.path.exists("chroma_db"):
+    ingest_data()
 # Configuration de la page
 st.set_page_config(
     page_title="EduGuide France — Assistant Administratif Étudiant",
